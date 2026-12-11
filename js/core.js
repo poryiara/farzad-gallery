@@ -45,9 +45,18 @@
     (window.FG_SEED.products || []).forEach((sp) => {
       if (!DB.products.some((p) => p.id === sp.id)) { DB.products.push(clone(sp)); changed = true; }
     });
+    const IMG_FIX = { 'img/p2190.png': 'img/p2190.jpg', 'img/p2194.png': 'img/p2194.jpg', 'img/p2288.png': 'img/p2288.jpg' };
+    const fixImg = (src) => IMG_FIX[src] || src;
     DB.products.forEach((p) => {
       const n = faDigits(p.name || '');
       if (n !== p.name) { p.name = n; changed = true; }
+      if (Array.isArray(p.images)) {
+        p.images = p.images.map((src) => { const f = fixImg(src); if (f !== src) changed = true; return f; });
+      }
+    });
+    (DB.posts || []).forEach((post) => {
+      const f = fixImg(post.image);
+      if (f !== post.image) { post.image = f; changed = true; }
     });
     return changed;
   }
