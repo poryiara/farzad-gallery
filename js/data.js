@@ -601,7 +601,7 @@ window.FG_SEED = {
       "cat": "women",
       "sub": "bracelet",
       "images": [
-        "img/p2194.png"
+        "img/p2194.jpg"
       ],
       "weights": [
         {
@@ -637,7 +637,7 @@ window.FG_SEED = {
       "cat": "women",
       "sub": "bracelet",
       "images": [
-        "img/p2288.png"
+        "img/p2288.jpg"
       ],
       "weights": [
         {
@@ -1233,7 +1233,7 @@ window.FG_SEED = {
       "cat": "women",
       "sub": "earrings",
       "images": [
-        "img/p2190.png"
+        "img/p2190.jpg"
       ],
       "weights": [
         {
@@ -2250,7 +2250,7 @@ window.FG_SEED = {
         {
           "productId": 2190,
           "name": "گوشواره ژولیت",
-          "image": "img/p2190.png",
+          "image": "img/p2190.jpg",
           "weight": 3.83,
           "qty": 1,
           "unitPrice": 128834000
@@ -2315,7 +2315,7 @@ window.FG_SEED = {
         {
           "productId": 2194,
           "name": "دستبند گوچی کد 121",
-          "image": "img/p2194.png",
+          "image": "img/p2194.jpg",
           "weight": 21.12,
           "qty": 1,
           "unitPrice": 746559000
@@ -2647,7 +2647,7 @@ window.FG_SEED = {
         {
           "productId": 2190,
           "name": "گوشواره ژولیت",
-          "image": "img/p2190.png",
+          "image": "img/p2190.jpg",
           "weight": 3.83,
           "qty": 1,
           "unitPrice": 128834000
@@ -3159,7 +3159,7 @@ window.FG_SEED = {
         {
           "productId": 2194,
           "name": "دستبند گوچی کد 121",
-          "image": "img/p2194.png",
+          "image": "img/p2194.jpg",
           "weight": 21.12,
           "qty": 1,
           "unitPrice": 746559000
@@ -4351,7 +4351,7 @@ window.FG_SEED = {
         {
           "productId": 2194,
           "name": "دستبند گوچی کد 121",
-          "image": "img/p2194.png",
+          "image": "img/p2194.jpg",
           "weight": 21.12,
           "qty": 1,
           "unitPrice": 746559000
@@ -4628,7 +4628,7 @@ window.FG_SEED = {
         {
           "productId": 2288,
           "name": "نیم ست گل رز انارکی",
-          "image": "img/p2288.png",
+          "image": "img/p2288.jpg",
           "weight": 12.98,
           "qty": 1,
           "unitPrice": 432922000
@@ -5074,7 +5074,7 @@ window.FG_SEED = {
         {
           "productId": 2194,
           "name": "دستبند گوچی کد 121",
-          "image": "img/p2194.png",
+          "image": "img/p2194.jpg",
           "weight": 21.12,
           "qty": 1,
           "unitPrice": 746559000
@@ -5173,7 +5173,7 @@ window.FG_SEED = {
         {
           "productId": 2190,
           "name": "گوشواره ژولیت",
-          "image": "img/p2190.png",
+          "image": "img/p2190.jpg",
           "weight": 3.83,
           "qty": 1,
           "unitPrice": 128834000
@@ -5336,7 +5336,7 @@ window.FG_SEED = {
       "id": "post4",
       "title": "نگهداری از طلا و جواهرات؛ ۷ نکته‌ی طلایی",
       "excerpt": "با چند عادت ساده، درخشش جواهراتتان را سال‌ها حفظ کنید.",
-      "image": "img/p2288.png",
+      "image": "img/p2288.jpg",
       "date": "2026-11-18T00:30:00+00:00",
       "author": "فرزاد گالری",
       "tag": "نگهداری",
