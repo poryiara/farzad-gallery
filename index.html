@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>فرزاد گالری | گالری طلای اصیل</title>
+<meta name="description" content="فرزاد گالری — خرید طلا و جواهرات ۱۸ عیار با ضمانت اصالت، قیمت‌گذاری شفاف و نرخ لحظه‌ای بازار.">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="stylesheet" href="css/app.css?v=13">
+<link rel="stylesheet" href="css/shop.css?v=13">
+<link rel="stylesheet" href="css/flow.css?v=13">
+<link rel="stylesheet" href="css/pages.css?v=13">
+</head>
+<body>
+<div id="shell-top"></div>
+<main id="view"></main>
+<div id="shell-bottom"></div>
+
+<script src="js/data.js?v=13"></script>
+<script src="js/core.js?v=13"></script>
+<script src="js/ui.js?v=13"></script>
+<script src="js/parts.js?v=13"></script>
+<script src="js/shell.js?v=13"></script>
+<script src="js/home.js?v=13"></script>
+<script src="js/shop.js?v=13"></script>
+<script src="js/flow.js?v=13"></script>
+<script src="js/pages.js?v=13"></script>
+<script>
+  FG.loadDB();
+  Shell.mount();
+  FG.startRouter();
+  FG.startSimulation();
+  // dev live-reload (localhost only)
+  if (location.hostname === '127.0.0.1' || location.hostname === 'localhost') {
+    let __v = null;
+    setInterval(async () => {
+      try {
+        const r = await fetch('ver.txt?t=' + Date.now(), { cache: 'no-store' });
+        const v = await r.text();
+        if (__v === null) __v = v;
+        else if (v !== __v) location.reload();
+      } catch (e) {}
+    }, 1500);
+  }
+</script>
+</body>
+</html>

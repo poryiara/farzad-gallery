@@ -1,0 +1,104 @@
+/* ============================================================
+   FLOW — cart / checkout / track / account extras
+   ============================================================ */
+/* order status pills (shared with storefront pages) */
+.st{display:inline-flex; align-items:center; gap:5px; padding:4px 10px; border-radius:999px; font-size:10px; font-weight:600; white-space:nowrap}
+.st::before{content:""; width:5px; height:5px; border-radius:50%; background:currentColor}
+.st-pending{background:rgba(224,168,79,.1); color:#eec27f; border:1px solid rgba(224,168,79,.22)}
+.st-paid{background:rgba(63,191,143,.1); color:#6fd9b2; border:1px solid rgba(63,191,143,.22)}
+.st-processing{background:rgba(212,175,55,.1); color:var(--gold-hi); border:1px solid rgba(212,175,55,.25)}
+.st-shipped{background:rgba(90,160,220,.1); color:#8fc3ef; border:1px solid rgba(90,160,220,.22)}
+.st-delivered{background:rgba(63,191,143,.12); color:#6fd9b2; border:1px solid rgba(63,191,143,.25)}
+.st-canceled{background:rgba(226,96,79,.1); color:#f09083; border:1px solid rgba(226,96,79,.22)}
+
+/* small order rows inside the checkout summary */
+.summary .adm-list-item{display:flex; align-items:center; gap:10px; border-bottom:1px dashed rgba(255,255,255,.05)}
+.summary .adm-list-item:last-child{border-bottom:0}
+.summary .adm-list-item .li-main{flex:1; min-width:0}
+.summary .adm-list-item .li-main b{display:block; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; font-weight:600; color:var(--ink2)}
+.summary .adm-list-item .li-main span{display:block; margin-top:2px; color:var(--muted3)}
+.summary .adm-list-item .li-val{color:var(--gold-hi); font-weight:700; white-space:nowrap; font-variant-numeric:tabular-nums}
+
+/* account */
+.account-head .adm-avatar{width:56px; height:56px; border-radius:50%; background:rgba(212,175,55,.12); border:1px solid var(--gold-line2); color:var(--gold-hi); display:grid; place-items:center; font-size:20px; font-weight:800; flex:none}
+.account-head h2{font-size:17px}
+#accountBody .card{transition:border-color .2s, transform .2s}
+#accountBody .card:hover{border-color:var(--gold-line2)}
+
+/* success sparkle */
+.success-wrap{position:relative}
+.success-wrap::before,
+.success-wrap::after{
+  content:""; position:absolute; inset:0; pointer-events:none; z-index:-1;
+  background:
+    radial-gradient(2px 2px at 18% 22%, rgba(247,231,163,.9), transparent 60%),
+    radial-gradient(2px 2px at 82% 30%, rgba(212,175,55,.8), transparent 60%),
+    radial-gradient(1.5px 1.5px at 70% 68%, rgba(247,231,163,.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 28% 74%, rgba(212,175,55,.7), transparent 60%),
+    radial-gradient(2px 2px at 50% 12%, rgba(212,175,55,.6), transparent 60%);
+  animation:sparkle 3.2s ease-in-out infinite alternate;
+}
+.success-wrap::after{animation-delay:1.6s; opacity:.6; transform:scale(1.06)}
+@keyframes sparkle{from{opacity:.25}to{opacity:1}}
+
+/* track card */
+.track-code{
+  font-family:Cormorant Garamond,serif; letter-spacing:.14em;
+  background:rgba(212,175,55,.07); border:1px dashed var(--gold-line2);
+  border-radius:14px; padding:16px 20px; text-align:center;
+}
+.track-code b{display:block; font-size:24px; color:var(--gold-hi)}
+.track-code span{font-size:10px; color:var(--muted2); letter-spacing:.04em; font-family:Vazirmatn,sans-serif}
+#trackInput{letter-spacing:.1em; text-align:center; font-weight:700}
+#trackForm .btn{flex:none; height:46px; padding:0 26px}
+
+/* order detail list inside tracking */
+.tl-body span{line-height:1.8}
+
+/* ---------- responsive ---------- */
+@media (max-width:860px){
+  .cart-layout .summary,.checkout-layout .summary{position:static}
+  .cart-layout,.checkout-layout{gap:20px}
+  .summary{padding:20px; border-radius:16px}
+  .summary h3{font-size:14px; margin-bottom:14px}
+  .sum-total .v{font-size:18px}
+  .cart-item{padding:12px; gap:12px}
+  .cart-item .ci-name{font-size:12px}
+  .cart-item .ci-side{flex-direction:row !important; align-items:center !important; justify-content:space-between; width:100%}
+  .cart-item .ci-side .small{display:none}
+  .steps{margin-bottom:22px}
+  .step{font-size:10.5px; gap:7px}
+  .step .n{width:25px; height:25px; font-size:10.5px}
+  .step-line{margin:0 8px}
+  .form-card{padding:18px; border-radius:16px}
+  .form-card h3{font-size:13.5px}
+  .success-wrap{padding:24px 0}
+  .success-ico{width:76px; height:76px}
+  .order-code{font-size:15px; padding:10px 18px}
+  .timeline{margin-top:20px}
+  .auth-card{padding:26px 20px}
+  .account-head{padding:16px !important}
+  .account-head .adm-avatar{width:46px; height:46px; font-size:16px}
+  .account-head h2{font-size:15px}
+  .tabs{margin:0 0 16px}
+  .tab-btn{padding:11px 14px; font-size:11.5px}
+  .track-code b{font-size:20px}
+  #trackForm{flex-wrap:wrap}
+  #trackForm .input{flex:1 1 100%}
+  #trackForm .btn{width:100%}
+}
+@media (max-width:560px){
+  .cart-item{grid-template-columns:60px 1fr}
+  .cart-item .ci-img{width:60px; height:60px}
+  .cart-item .ci-price{font-size:12px}
+  .cart-item .ci-meta span:nth-child(3){display:none}
+  .cart-item .ci-actions{gap:8px}
+  .steps{gap:2px}
+  .step .n{width:22px; height:22px; font-size:9.5px}
+  .step{font-size:9.5px}
+  .step-line{margin:0 5px; min-width:8px}
+  .radio-card{padding:12px 13px; gap:10px}
+  .radio-card .rc-title{font-size:12px}
+  .radio-card .rc-sub{font-size:10px}
+  .summary .adm-list-item .li-main b{font-size:10px !important}
+}
